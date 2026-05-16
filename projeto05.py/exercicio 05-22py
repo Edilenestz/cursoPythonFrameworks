@@ -1,0 +1,11 @@
+from os import system as limptela
+limptela ("cls")
+
+# Define a lista inicial com os números de telefone em formato de texto
+telefones = ["9999-1111", "8888-2222", "7777-3333"]
+
+# Une os elementos da lista em uma única string, colocando " | " entre eles
+texto = " | ".join(telefones)
+
+# Exibe a string resultante
+print(texto)

@@ -1,0 +1,4 @@
+("\n----------------------")
+print("Bem vindo ao jogo!")
+print("Precione Enter jogo")
+print("T:carrossel\t\nC:começar\t\nF:fim\t\nI:iniciar")
